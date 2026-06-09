@@ -1,0 +1,75 @@
+ <style>
+ *{
+ margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+body{
+    background :#f0f0f0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+ }
+ .ticket{
+    position:relative;
+    width: 950px;
+    height: 350px;
+    max-width:80%;
+    background:#695d7d;
+    border:0.1px dashed #000;
+    border-radius: 15px;
+    padding: 25px;
+    display:flex;
+    gap:20px;
+    overflow:hidden;
+ }
+    .ticket::before,
+    .ticket::after{
+       content:"";
+       position:absolute;
+       top:60%;
+       width: 160px;
+       height:160px;
+       background :#f0f0f0;
+       border-radius: 80%;
+       transform:translateY(-80%);
+    }
+    .ticket::before{
+        left:-60px;
+    }
+    .ticket::after{
+        right:-60px;
+    }
+    .ticket-image{
+    width: 100px;
+    height: 100px;
+    overflow:hidden;
+    border-radius: 15px;
+    }
+      .ticket-image img{
+         width: 20%;
+         height: 40%;
+         object-fit:cover;
+         position: absolute;
+         top: 105px;     
+         left: 160px;  
+      }
+   .ticket-information{
+   flex:1;
+   
+    padding:10px 15px;
+   }
+   
+   .ticket-fecha{
+   color:#f0f0f0;
+    font-size:1.3rem;
+    font-weight:bold;
+    border-top:2px dashed #2ea3ff;
+    padding-top:10px;
+    margin-bottom:15px;
+   }
+    </style>
